@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Command Center</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-animation">
+        <img src="0_GettyImages-1408242954.jpg" alt="Background" class="bg-image">
+        <div class="bg-oval oval"></div>
+        <div class="bg-oval oval"></div>
+        <div class="bg-oval oval"></div>
+        <div class="bg-oval oval-4"></div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div class="weather-widget" id="weather-widget">
+                <i class="fas fa-cloud-sun weather-icon"></i>
+                <span class="weather-temp">24°C</span>
+                <span class="weather-location">New York</span>
+            </div>
+            <div class="date-display" id="date-display">Monday, June 10</div>
+        </div>
+
+        <div class="main-content">
+            <h1 class="greeting" id="greeting">Good Morning</h1>
+            <h2 class="clock" id="clock">8:00:00 AM</h2>
+
+            <div class="quote-container">
+                <p class="quote" id="quote">"The only way to do great work is to love what you do."</p>
+                <p class="quote-author">- Davis odhiambo</p>
+            </div>
+
+            <div class="search-bar">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search Google...">
+                <button onclick="performSearch()" class="search-btn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="links" id="links-container"></div>
+
+            <button class="edit-toggle" id="edit-toggle">
+                <i class="fas fa-edit"></i>
+                Customize Links
+            </button>
+        </div>
+
+        <div class="footer">
+            <p>Made with <i class="fas fa-heart" style="color: #2bf004;"></i> by Your Name</p>
+        </div>
+    </div>
+
+    <div class="modal" id="signin-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-sign-in-alt"></i> Sign In Required</h3>
+                <button class="modal-close" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>You need to sign in to access this service. Choose your sign-in method:</p>
+                <div class="signin-options">
+                    <button class="signin-btn google-btn" onclick="signInWith('google')">
+                        <i class="fab fa-google"></i>
+                        Sign in with Google
+                    </button>
+                    <button class="signin-btn github-btn" onclick="signInWith('github')">
+                        <i class="fab fa-github"></i>
+                        Sign in with GitHub
+                    </button>
+                    <button class="signin-btn email-btn" onclick="signInWith('email')">
+                        <i class="fas fa-envelope"></i>
+                        Sign in with Email
+                    </button>
+                    <button class="signin-btn direct-btn" onclick="visitDirectly()">
+                        <i class="fas fa-external-link-alt"></i>
+                        Visit Site Directly
+                    </button>
+                </div>
+                <div class="guest-option">
+                    <label>
+                        <input type="checkbox" id="remember-choice"> Remember my choice for this site
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
